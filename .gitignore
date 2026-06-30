@@ -1,0 +1,5 @@
+YOLO_Resultados/
+runs/
+__pycache__/
+*.pyc
+notebooks/Proyecto_Deteccion.ipynb
